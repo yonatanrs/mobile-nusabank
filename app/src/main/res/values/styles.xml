@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.NusaBank" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F7F4EF</item>
+        <item name="android:statusBarColor">#F7F4EF</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.NusaBank.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#F7F4EF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_nusabank_splash</item>
+        <item name="windowSplashScreenIconBackgroundColor">#F7F4EF</item>
+        <item name="postSplashScreenTheme">@style/Theme.NusaBank</item>
+    </style>
+</resources>
